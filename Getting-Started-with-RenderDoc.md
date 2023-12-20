@@ -31,5 +31,17 @@ Hit F12 to capture the frame. You can do this multiple times if desired. Once yo
 
 You should see a screen similar to this.
 
+<img width="1446" alt="renderdoc_open_capture" src="https://github.com/andyoneal/SphereOpt/assets/2807932/c278dbcd-9bbb-4e48-bc8a-4afe24961095">
+
+## Now What?
+
+The Event Browser on the left lets you step through each draw (or similar) call. As you move down through events, the Texture Viewer tab will show the scene as it is drawn for each draw call. If you want to skip to the interesting stuff, open the Colour Pass #5 section.
+
+With a Draw event selected, the Pipeline State tab will show each step in the rendering process. The most interesting steps being the Vertex and Fragment steps. This will show buffers/textures attached and the name of the shader used, among other details. Next to the shader name, you can even view the semi-decompiled source for the shader.
+
+With a Draw event selected, the Mesh Viewer tab will show the actual mesh being rendered in wireframe. Also shows the variables passed per vertex such as its position, normals, tangents, and UVs. Also shows the output of the vertex shader on the right.
+
+
+
 
 
