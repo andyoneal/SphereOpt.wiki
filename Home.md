@@ -1,1 +1,1 @@
-Welcome to the SphereOpt wiki!
+[Getting Started with RenderDoc](https://github.com/andyoneal/SphereOpt/wiki/Getting-Started-with-RenderDoc)
