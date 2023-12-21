@@ -44,6 +44,9 @@ The Event Browser on the left lets you step through each draw (or similar) call.
 ### Pipeline State
 With a Draw event selected, the Pipeline State tab will show each step in the rendering process. The most interesting steps being the Vertex and Fragment steps. This will show buffers/textures attached, constant buffers, and the name of the shader used, among other details. Next to the shader name, you can even view the semi-decompiled source for the shader.
 
+[Details](https://github.com/andyoneal/SphereOpt/wiki/Pipeline-State-%E2%80%90-Details)
+
+
 <img width="1515" alt="renderdoc_pipeline_state" src="https://github.com/andyoneal/SphereOpt/assets/2807932/eff1f508-1129-411a-86ef-814d84c2d3c6">
 
 
