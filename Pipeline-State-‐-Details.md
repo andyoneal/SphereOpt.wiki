@@ -21,7 +21,7 @@ The vertex shader stage runs once per vertex. It uses the data configured in the
 
 This is the vertex shader used on this draw call. Luckily for us, the original name is included. This is usually the easiest place to identify what is being rendered, other than looking at the mesh itself.
 
-You can view the shader, but only in its "semi-compiled" form called DXBC. This is tough to read and can't be altered and re-compiled. Luckily there are some tools out there that will decompile DXBC into HLSL, which is the language used in Unity shaders.
+You can view the shader, but only in its "semi-compiled" form called DXBC. This is tough to read and can't be altered and re-compiled. Luckily there are [some tools](https://github.com/hellokenlee/fxcd) out there that will decompile DXBC into HLSL, which is the language used in Unity shaders.
 
 ### Resources
 
