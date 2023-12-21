@@ -1,5 +1,8 @@
 This is an example description of the different passes and events when rendering a frame. Your's may look different depending on the scene and what kind of graphics options are enabled.
 
+<img width="282" alt="eventbrowser" src="https://github.com/andyoneal/SphereOpt/assets/2807932/4a46846e-c828-4cb2-ab6c-bcf00d7d54b0">
+
+
 **Compute Pass #1**
 * All of the LOD compute shaders that run first and decide which objects should be rendered and at what LOD.
     * `Dispatch(44, 1, 1)` 44 instances of an object are passed to the compute shader
