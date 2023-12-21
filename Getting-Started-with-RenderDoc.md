@@ -38,6 +38,8 @@ You should see a screen similar to this.
 ### Event Browser
 The Event Browser on the left lets you step through each draw (or similar) call. As you move down through events, the Texture Viewer tab will show the scene as it is drawn for each draw call. If you want to skip to the interesting stuff, open the Colour Pass #5 section.
 
+[Details](https://github.com/andyoneal/SphereOpt/wiki/Event-Browser-%E2%80%90-Details)
+
 
 ### Pipeline State
 With a Draw event selected, the Pipeline State tab will show each step in the rendering process. The most interesting steps being the Vertex and Fragment steps. This will show buffers/textures attached, constant buffers, and the name of the shader used, among other details. Next to the shader name, you can even view the semi-decompiled source for the shader.
